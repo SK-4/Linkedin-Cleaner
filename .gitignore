@@ -1,0 +1,14 @@
+# OS generated files
+.DS_Store
+
+# Temporary files
+/tmp/
+*.log
+
+# Extension specific
+.gemini/
+process_icon.py
+all_models.txt
+list_models.js
+test_api.js
+node_modules/

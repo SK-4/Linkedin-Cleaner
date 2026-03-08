@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>LinkedIn Feed Cleaner</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="header">
+        <h2>LinkedIn Feed Cleaner</h2>
+        <div class="header-right">
+            <div id="aiStatusBadge" class="ai-badge" title="AI Filter Status">AI OFF</div>
+            <div class="settings-icon" id="openOptionsBtn" title="AI Settings">⚙️</div>
+        </div>
+    </div>
+
+    <div class="stats-card">
+        <div class="stat-value" id="noisePercentage">0%</div>
+        <div class="stat-label">Feed Cleaned</div>
+        <div class="stat-subtext">
+            <span id="hiddenTodayText">0 hidden</span>
+            <span class="time-saved" id="timeSavedText"></span>
+        </div>
+    </div>
+
+    <div class="options">
+        <div class="options-header">Filters</div>
+        <label>
+            <input type="checkbox" id="hideBrag" checked>
+            <span>Brags & Hype <span class="ai-label">✨ AI</span></span>
+        </label>
+        <label>
+            <input type="checkbox" id="hideHiring"> Hiring Posts
+        </label>
+        <label>
+            <input type="checkbox" id="hideReposts"> Reposts
+        </label>
+    </div>
+
+    <div class="custom-keywords">
+        <label for="customKeywords">Block keywords:</label>
+        <div class="input-wrapper">
+            <input type="text" id="customKeywords" placeholder="comma, separated, words">
+            <button id="saveBtn">Save</button>
+        </div>
+    </div>
+
+    <div id="status" class="status-msg"></div>
+
+    <script src="popup.js"></script>
+</body>
+
+</html>
